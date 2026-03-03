@@ -1,0 +1,18 @@
+from data import get_data
+import util
+marine_data = get_data()
+print("Marine Dataset Shape:", marine_data.shape)
+print("\nFirst 5 Records:\n", marine_data[:5])
+print("\nTotal Fish Per Location (first 5):")
+print(util.total_per_location(marine_data)[:5])
+print("\nTotal Fish Per Species:")
+print(util.total_per_species(marine_data))
+print("\nAverage Population:", util.average_population(marine_data))
+print("Maximum Population:", util.max_population(marine_data))
+print("Minimum Population:", util.min_population(marine_data))
+print("\nStandard Deviation:", util.standard_deviation(marine_data))
+print("\nLocations with Tuna > 150:", util.find_high_tuna(marine_data))
+print("\nAfter 10% Growth (first 5 rows):")
+print(util.growth_10_percent(marine_data)[:5])
+print("\nMatrix Multiplication (Species Correlation Matrix):")
+print(util.matrix_multiply(marine_data))
